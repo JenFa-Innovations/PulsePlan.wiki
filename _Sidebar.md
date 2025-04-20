@@ -21,4 +21,4 @@
 - [How to Contribute](contributor_guide.md)
 
 ## License
-- [MIT License](license.md)
+- [MIT License](https://github.com/JenFa-Innovations/PulsePlan/blob/main/LICENSE)
