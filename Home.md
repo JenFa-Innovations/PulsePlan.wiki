@@ -27,7 +27,7 @@ We welcome contributions to PulsePlan! If you would like to contribute, please s
 
 ## License
 
-PulsePlan is an open-source project licensed under the MIT License. Please see the **[LICENSE](LICENSE)** file for more details.
+PulsePlan is an open-source project licensed under the MIT License. Please see the **[LICENSE](https://github.com/JenFa-Innovations/PulsePlan/blob/main/LICENSE)** file for more details.
 
 ## Contact
 
